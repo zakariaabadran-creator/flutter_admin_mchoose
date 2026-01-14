@@ -1,0 +1,21 @@
+# ملفات فلاتر المؤقتة
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# ملفات التعريف الخاصة بالمنصات
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# ملفات الواجهة البرمجية (VS Code / Android Studio)
+.vscode/
+.idea/
+*.iml
+
+# ملفات النظام
+.DS_Store
